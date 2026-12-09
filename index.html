@@ -228,7 +228,7 @@ function searchWaybill() {
         ${scan ? `
           <strong>Customer:</strong> ${scan.customer || "N/A"}<br>
           <strong>Reason:</strong> ${scan.reason || "N/A"}<br>
-          <strong>Scanned Date:</strong> ${scan.date || "N/A"}<br>
+          <strong>Scanned Date:</strong> ${scan.timestamp ? new Date(scan.timestamp).toLocaleDateString() : "N/A"}<br>
           <strong>Scanned Time:</strong> ${scan.timestamp ? new Date(scan.timestamp).toLocaleTimeString() : "N/A"}<br>
         ` : ""}
         ${pod ? `
